@@ -28,12 +28,12 @@ export default function About(){
                         <article>
                             <h3>BS in Computer Science</h3>
                             <p>Cavite State University – Naic Campus</p>
-                            <p>Graduated 2026 &bull; Capstone Thesis Group Leader</p>
+                            <p>Graduated 2026 &bull; Thesis Group Leader</p>
                         </article>
                         <article>
                             <h3>Academic OJT Intern (240 Hours)</h3>
                             <p>Software &amp; Systems Development</p>
-                            <p>Completed 2026</p>
+                            <p>Completed 2024</p>
                         </article>
                     </section>
 

@@ -12,10 +12,10 @@ export default function Contact (){
                     <div>
                         <h2>Socials &amp; Profiles</h2>
                         <ul>
-                            <li><Link to="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</Link></li>
-                            <li><Link to="https://linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</Link></li>
-                            <li><Link to="https://facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</Link></li>
-                            <li><Link to="https://instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</Link></li>
+                            <li><Link to="https://github.com/CaptainCruda25" target="_blank" rel="noopener noreferrer">GitHub</Link></li>
+                            <li><Link to="https://linkedin.com/in/carl-emmanuel-cruda" target="_blank" rel="noopener noreferrer">LinkedIn</Link></li>
+                            <li><Link to="https://facebook.com/carl.emmanuel.cruda" target="_blank" rel="noopener noreferrer">Facebook</Link></li>
+                            <li><Link to="https://instagram.com/captaincruda25" target="_blank" rel="noopener noreferrer">Instagram</Link></li>
                             {/* <li><Link to="https://x.com/" target="_blank" rel="noopener noreferrer">X (Twitter)</Link></li> Change it if you have one */}
                             <li><Link to="mailto:crudacarlemmanuelt25@gmail.com">Email</Link></li>
                         </ul>

@@ -1,6 +1,33 @@
 import React, {useState, useEffect} from 'react'
 import { Link } from 'react-router-dom'
 import Content from './content'
+// Import all the images
+// Project 1
+import proj1_homePage from './assets/proj1/frontpage.png'
+import proj1_dashboard from './assets/proj1/dashboard.png'
+import proj1_profile from'./assets/proj1/attendanceprofile.png'
+import proj1_studrecord from './assets/proj1/studrecord.png'
+import proj1_facultyrecord from './assets/proj1/facultyrec.png'
+import proj1_attendance from './assets/proj1/Attendance.png'
+import proj1_reportPage from './assets/proj1/reports.png'
+import proj1_events from './assets/proj1/events.png'
+import proj1_eventReport from './assets/proj1/Event-Report.png'
+import proj1_email from './assets/proj1/emailCert.png'
+import proj1_certs from './assets/proj1/certs.png'
+// Project 2
+import proj2_login from './assets/proj2/login.png'
+import proj2_home from './assets/proj2/home.png'
+import proj2_dashboard from './assets/proj2/dashboard.png'
+import proj2_employee from './assets/proj2/emprecords.png'
+import proj2_intern from './assets/proj2/internrecords.png'
+import proj2_calendar from './assets/proj2/calendar.png'
+import proj2_settings from './assets/proj2/settings.png'
+import proj2_attendance from './assets/proj2/attendanceprofile.png'
+// Project 3
+import proj3_login from './assets/proj3/musikapihan_login.png'
+import proj3_register from './assets/proj3/musikapihan_register.png'
+import proj3_forgotpass from './assets/proj3/musikapihan_forgotpass.png'
+import proj3_dashboard from './assets/proj3/musikapihan_dashboard.png'
 
 function Carousel({children, slideduration=4000}){
     const [index, setIndex] = useState(0);
@@ -58,7 +85,7 @@ export default function Projects(){
         <>
             <Content>
                 <main>
-                    <section aria-labelledby="projects-heading">
+                    <section aria-labelledby="projects-heading" aria-label="Biometric Event Management Screenshots">
                         <h1 id="projects-heading">Projects Compilation</h1>
                         <p>
                             A selection of web platforms, real-time networking tools, and hardware-software integrations I have engineered.
@@ -68,13 +95,37 @@ export default function Projects(){
                             <div className="project-carousel" >                                    
                                 <Carousel playduration={3000} >
                                     <div className="carousel-slide">
-                                        <img src="/about.JPG" alt="Role-Based Admin Dashboard Screenshot" />
+                                        <img src={proj1_homePage} alt="Role-Based Admin Dashboard Screenshot" />
                                     </div>
                                     <div className="carousel-slide">
-                                        <img src="/about.JPG" alt="Role-Based Admin Dashboard Screenshot" />
+                                        <img src={proj1_dashboard} alt="Role-Based Admin Dashboard Screenshot" />
                                     </div>
                                     <div className="carousel-slide">
-                                        <img src="/about.JPG" alt="Role-Based Admin Dashboard Screenshot" />
+                                        <img src={proj1_profile} alt="Role-Based Admin Dashboard Screenshot" />
+                                    </div>
+                                    <div className="carousel-slide">
+                                        <img src={proj1_studrecord} alt="Role-Based Admin Dashboard Screenshot" />
+                                    </div>
+                                    <div className="carousel-slide">
+                                        <img src={proj1_facultyrecord} alt="Role-Based Admin Dashboard Screenshot" />
+                                    </div>
+                                    <div className="carousel-slide">
+                                        <img src={proj1_attendance} alt="Role-Based Admin Dashboard Screenshot" />
+                                    </div>
+                                    <div className="carousel-slide">
+                                        <img src={proj1_reportPage} alt="Role-Based Admin Dashboard Screenshot" />
+                                    </div>
+                                    <div className="carousel-slide">
+                                        <img src={proj1_events} alt="Role-Based Admin Dashboard Screenshot" />
+                                    </div>
+                                    <div className="carousel-slide">
+                                        <img src={proj1_eventReport} alt="Role-Based Admin Dashboard Screenshot" />
+                                    </div>
+                                    <div className="carousel-slide">
+                                        <img src={proj1_email} alt="Role-Based Admin Dashboard Screenshot" />
+                                    </div>
+                                    <div className="carousel-slide">
+                                        <img src={proj1_certs} alt="Role-Based Admin Dashboard Screenshot" />
                                     </div>
                                 </Carousel>
                             </div>
@@ -93,39 +144,37 @@ export default function Projects(){
                                 <li className="badge-featured">Biometric Fingerprint</li>
                                 <li>jQuery AJAX</li>
                             </ul>
-                            <a href="#">View Repository</a>
+                            <Link to="https://e-vent.cvsunaic.com/" target="_blank">View Live Site</Link>
                         </article>
 
-                        {/* Project 1 */}
+                        {/* Project 2 */}
                         <article>
-                            <div className="project-carousel" data-autoplay="3500" aria-label="Biometric Event Management Screenshots">
+                            <div className="project-carousel" data-autoplay="3500" aria-label="Intern Attendance System">
                                 <div className="carousel-track">
                                     <Carousel playduration={3000}>
                                         <div className="carousel-slide">
-                                            <img src="/about.JPG" alt="Role-Based Admin Dashboard Screenshot" />
+                                            <img src={proj2_login} alt="Role-Based Admin Dashboard Screenshot" />
                                         </div>
                                         <div className="carousel-slide">
-                                            <div className="biometric-banner">
-                                                <div className="biometric-reticle">
-                                                    <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-                                                        <path d="M12 10a2 2 0 0 0-2 2c0 1.02-.1 2.51-.26 4" />
-                                                        <path d="M14 13.12c0 2.38 0 6.38-1 8.88" />
-                                                        <path d="M17.29 21.02c.12-.6.43-2.3.5-3.02" />
-                                                        <path d="M2 12a10 10 0 0 1 18-6" />
-                                                        <path d="M2 16h.01" />
-                                                        <path d="M21.8 16c.2-2 .131-5.354 0-6" />
-                                                        <path d="M5 19.5C5.5 18 6 15 6 12a6 6 0 0 1 .34-2" />
-                                                        <path d="M8.65 22c.21-.66.45-1.32.57-2" />
-                                                        <path d="M9 6.8a6 6 0 0 1 9 5.2v2" />
-                                                    </svg>
-                                                    <div className="biometric-scan-line"></div>
-                                                </div>
-                                                <span className="biometric-status">Fingerprint Scanner Ready</span>
-                                            </div>
+                                            <img src={proj2_home} alt="Role-Based Admin Dashboard Screenshot" />
                                         </div>
-                                        
                                         <div className="carousel-slide">
-                                            <img src="https://via.placeholder.com/600x360/15100D/FFC651?text=Live+Attendance+Logs" alt="Live Attendance Logs Screenshot" />
+                                            <img src={proj2_dashboard} alt="Role-Based Admin Dashboard Screenshot" />
+                                        </div>
+                                        <div className="carousel-slide">
+                                            <img src={proj2_employee} alt="Role-Based Admin Dashboard Screenshot" />
+                                        </div>
+                                        <div className="carousel-slide">
+                                            <img src={proj2_intern} alt="Role-Based Admin Dashboard Screenshot" />
+                                        </div>
+                                        <div className="carousel-slide">
+                                            <img src={proj2_calendar} alt="Role-Based Admin Dashboard Screenshot" />
+                                        </div>
+                                        <div className="carousel-slide">
+                                            <img src={proj2_settings} alt="Role-Based Admin Dashboard Screenshot" />
+                                        </div>
+                                        <div className="carousel-slide">
+                                            <img src={proj2_attendance} alt="Live Attendance Logs Screenshot" />
                                         </div>
                                     </Carousel>
                                 </div>
@@ -144,9 +193,39 @@ export default function Projects(){
                                 <li className="badge-featured">Biometric Fingerprint</li>
                                 <li>jQuery AJAX</li>
                             </ul>
-                            <a href="#">View Repository</a>
+                            <Link to="#" target="_blank">View Repository</Link>
                         </article>
 
+                        <article>
+                            <div className="project-carousel" aria-label="ESP32 Motion System Screenshots">
+                                <Carousel playduration={3000}>
+                                    <div className="carousel-slide">
+                                        <img src={proj3_login} alt="ESP32 and PIR Motion Sensor Setup" />
+                                    </div>
+                                    <div className="carousel-slide">
+                                        <img src={proj3_register} alt="PHP Ratchet WebSocket Stream" />
+                                    </div>
+                                    <div className="carousel-slide">
+                                        <img src={proj3_forgotpass} alt="Live Browser Alert Logs" />
+                                    </div>
+                                    <div className="carousel-slide">
+                                        <img src={proj3_dashboard} alt="Live Browser Alert Logs" />
+                                    </div>
+                                </Carousel>
+                            </div>
+
+                            <h2>ESP32 Motion &amp; WebSocket Alert System</h2>
+                            <p>
+                                Hardware-to-web pipeline connecting ESP32 and PIR motion sensors to a PHP Ratchet WebSocket server 
+                                for instant browser notifications and database logging.
+                            </p>
+                            <ul>
+                                <li>Java</li>
+                                <li>Java FX</li>
+                                <li>MySQL</li>
+                            </ul>
+                            <Link path="#">View Repository</Link>
+                        </article>
                     
                         <article>
                             <div className="project-carousel" aria-label="ESP32 Motion System Screenshots">
@@ -173,7 +252,7 @@ export default function Projects(){
                                 <li>PHP Ratchet</li>
                                 <li>WebSockets</li>
                             </ul>
-                            <a href="#">View Repository</a>
+                            <Link to="#" target="_blank">View Repository</Link>
                         </article>
 
                         
@@ -190,9 +269,6 @@ export default function Projects(){
                                         <img src="https://via.placeholder.com/600x360/15100D/FFE6CC?text=Feature+Importance+Plot" alt="Feature Importance Chart" />
                                     </div>
                                 </Carousel>
-                                <button type="button" className="carousel-btn carousel-prev" aria-label="Previous slide">&#10094;</button>
-                                <button type="button" className="carousel-btn carousel-next" aria-label="Next slide">&#10095;</button>
-                                <div className="carousel-dots" aria-label="Slide pagination"></div>
                             </div>
 
                             <h2>Student Exam Score Predictor</h2>
@@ -205,7 +281,7 @@ export default function Projects(){
                                 <li>pandas</li>
                                 <li>scikit-learn</li>
                             </ul>
-                            <a href="#">View Repository</a>
+                            <Link to="#" target="_blank">View Repository</Link>
                         </article>
                     </section>
                 </main>
