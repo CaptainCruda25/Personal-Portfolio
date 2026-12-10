@@ -28,7 +28,39 @@ import proj3_login from './assets/proj3/musikapihan_login.png'
 import proj3_register from './assets/proj3/musikapihan_register.png'
 import proj3_forgotpass from './assets/proj3/musikapihan_forgotpass.png'
 import proj3_dashboard from './assets/proj3/musikapihan_dashboard.png'
+// Project 4
+import CANMARK_1 from './assets/proj4/Landing-Page.png'
+import CANMARK_2 from './assets/proj4/Login.png'
+import CANMARK_3 from './assets/proj4/MarketPlace.png'
+import CANMARK_4 from './assets/proj4/Product.png'
+import CANMARK_5 from './assets/proj4/Categories.png'
+import CANMARK_6 from './assets/proj4/Rankings.png'
+import CANMARK_7 from './assets/proj4/Register.png'
+import CANMARK_8 from './assets/proj4/Mode-of-Payment.png'
+import CANMARK_9 from './assets/proj4/Success.png'
+// Project 5
+import POS_1 from './assets/proj5/Landing-Page.png'
+import POS_2 from './assets/proj5/Dashboard.png'
+import POS_3 from './assets/proj5/PayOrder-page.png'
+import POS_4 from './assets/proj5/PrintReceipt-Page.png'
+import POS_5 from './assets/proj5/Products-Page.png'
+import POS_6 from './assets/proj5/Profile-Page.png'
+import POS_7 from './assets/proj5/Receipt-Page.png'
+// Project 6
+import proj6_1 from './assets/proj6/proj6_1.jpg'
+import proj6_2 from './assets/proj6/proj6_2.jpg'
+import proj6_3 from './assets/proj6/proj6_3.jpg'
+import proj6_4 from './assets/proj6/proj6_4.jpg'
+import proj6_5 from './assets/proj6/proj6_5.jpg'
+// Project 7
+import proj7_1 from './assets/proj7/cv_generator.png'
+import proj7_2 from './assets/proj7/cv_save_download.png'
+// Project 8
+import proj8_1 from './assets/proj8/scoreprediction.png'
+// Project 9
+import proj9_1 from './assets/proj9/proj9.png'
 
+// Carousel
 function Carousel({children, slideduration=4000}){
     const [index, setIndex] = useState(0);
     const [pause, setPause] = useState(false);
@@ -180,64 +212,157 @@ export default function Projects(){
                                 </div>
                             </div>
 
-                            <h2>Biometric Event Management &amp; Attendance System</h2>
+                            <h2>Real-Time Intern DTR &amp; Attendance System</h2>
                             <p>
-                                Multi-role campus platform supporting Super Administrators, 
-                                Organizers, Faculty, Students, and Guest Speakers, integrated 
-                                with biometric fingerprint authentication for tamper-proof check-ins, 
-                                secure session handling, and real-time attendance logging.
+                                A real-time Daily Time Record (DTR) web system powered by PHP and 
+                                Ratchet WebSockets that broadcasts live intern time-in and time-out logs to monitoring 
+                                dashboards instantly without manual page reloads.
                             </p>
                             <ul>
                                 <li>PHP</li>
+                                <li className="badge-featured">Ratchet WebSockets</li>
+                                <li>JavaScript</li>
                                 <li>MySQL</li>
-                                <li className="badge-featured">Biometric Fingerprint</li>
+                                {/* <li className="badge-featured">Biometric Fingerprint</li> Uncomment this if the biometrics or RFID are integrated */}
                                 <li>jQuery AJAX</li>
                             </ul>
                             <Link to="#" target="_blank">View Repository</Link>
                         </article>
-
+                        
+                        {/* Project 3 */}
                         <article>
-                            <div className="project-carousel" aria-label="ESP32 Motion System Screenshots">
+                            <div className="project-carousel" aria-label="Java Desktop Management System Screenshots">
                                 <Carousel playduration={3000}>
                                     <div className="carousel-slide">
-                                        <img src={proj3_login} alt="ESP32 and PIR Motion Sensor Setup" />
+                                        <img src={proj3_login} alt="Java Desktop Management System Login" />
                                     </div>
                                     <div className="carousel-slide">
-                                        <img src={proj3_register} alt="PHP Ratchet WebSocket Stream" />
+                                        <img src={proj3_register} alt="Java Desktop Management System Register" />
                                     </div>
                                     <div className="carousel-slide">
-                                        <img src={proj3_forgotpass} alt="Live Browser Alert Logs" />
+                                        <img src={proj3_forgotpass} alt="Java Desktop Management System Forgot Password" />
                                     </div>
                                     <div className="carousel-slide">
-                                        <img src={proj3_dashboard} alt="Live Browser Alert Logs" />
+                                        <img src={proj3_dashboard} alt="Java Desktop Management System Dashboard" />
                                     </div>
                                 </Carousel>
                             </div>
 
-                            <h2>ESP32 Motion &amp; WebSocket Alert System</h2>
+                            <h2>Java Desktop Management System</h2>
                             <p>
-                                Hardware-to-web pipeline connecting ESP32 and PIR motion sensors to a PHP Ratchet WebSocket server 
-                                for instant browser notifications and database logging.
+                                A Java desktop application built with JavaFX that includes user login, registration, 
+                                password recovery, and a dashboard with a data table for managing records
                             </p>
                             <ul>
                                 <li>Java</li>
                                 <li>Java FX</li>
                                 <li>MySQL</li>
+                                <li className="badge-featured">Authentication</li>
                             </ul>
-                            <Link path="#">View Repository</Link>
+                            <Link path="#" target="_blank">View Repository</Link>
                         </article>
-                    
+
+                        {/* Project 4 */}
+                        <article>
+                            <div className="project-carousel" aria-label="CANMARK E-Commerce Screenshots">
+                                <Carousel playduration={3000}>
+                                    <div className="carousel-slide">
+                                        <img src={CANMARK_1} alt="CANMARK E-Commerce Page" />
+                                    </div>
+                                    <div className="carousel-slide">
+                                        <img src={CANMARK_2} alt="CANMARK E-Commerce Page" />
+                                    </div>
+                                    <div className="carousel-slide">
+                                        <img src={CANMARK_3} alt="CANMARK E-Commerce Page" />
+                                    </div>
+                                    <div className="carousel-slide">
+                                        <img src={CANMARK_4} alt="CANMARK E-Commerce Page" />
+                                    </div>
+                                    <div className="carousel-slide">
+                                        <img src={CANMARK_5} alt="CANMARK E-Commerce Page" />
+                                    </div>
+                                    <div className="carousel-slide">
+                                        <img src={CANMARK_6} alt="CANMARK E-Commerce Page" />
+                                    </div>
+                                    <div className="carousel-slide">
+                                        <img src={CANMARK_7} alt="CANMARK E-Commerce Page" />
+                                    </div>
+                                    <div className="carousel-slide">
+                                        <img src={CANMARK_8} alt="CANMARK E-Commerce Page" />
+                                    </div>
+                                    <div className="carousel-slide">
+                                        <img src={CANMARK_9} alt="CANMARK E-Commerce Page" />
+                                    </div>
+                                </Carousel>
+                            </div>
+
+                            <h2>CANMARK E-Commerce</h2>
+                            <p>
+                                A Figma e-commerce prototype designed for Cavite State University students 
+                                to buy and sell items, reworking and customizing an existing UI concept by 
+                                Mad Brains to focus on local campus marketplace usability.
+                            </p>
+                            <ul>
+                                <li className="badge-featured">Figma</li>
+                            </ul>
+                            <Link to="https://sl1nk.com/cR0b17a" target="_blank">View Prototype</Link>
+                        </article>
+
+                        {/* Project 5 */}
+                        <article>
+                            <div className="project-carousel" aria-label="Elaine, Lee, and Jecie’s Carinderia POS Screenshots">
+                                <Carousel playduration={3000}>
+                                    <div className="carousel-slide">
+                                        <img src={POS_1} alt="Elaine, Lee, and Jecie’s Carinderia POS Landing Page" />
+                                    </div>
+                                    <div className="carousel-slide">
+                                        <img src={POS_2} alt="Elaine, Lee, and Jecie’s Carinderia POS" />
+                                    </div>
+                                    <div className="carousel-slide">
+                                        <img src={POS_3} alt="Elaine, Lee, and Jecie’s Carinderia POS" />
+                                    </div>
+                                    <div className="carousel-slide">
+                                        <img src={POS_4} alt="Elaine, Lee, and Jecie’s Carinderia POS" />
+                                    </div>
+                                    <div className="carousel-slide">
+                                        <img src={POS_5} alt="Elaine, Lee, and Jecie’s Carinderia POS" />
+                                    </div>
+                                </Carousel>
+                            </div>
+
+                            <h2>Elaine, Lee, and Jecie’s Carinderia POS</h2>
+                            <p>
+                                A point-of-sale (POS) web application for a local carinderia that organizes food items, 
+                                displays real-time dish availability, and lets administrators add and manage daily menus.
+                            </p>
+                            <ul>
+                                <li className="badge-featured">PHP</li>
+                                <li>jQuery Ajax</li>
+                                <li>JavaScript</li>
+                                <li>BootStrap</li>
+                                <li>MySQL</li>
+                            </ul>
+                            <Link to="#" target="_blank">View Repository</Link>
+                        </article>
+
+                        {/* Project 6 */}
                         <article>
                             <div className="project-carousel" aria-label="ESP32 Motion System Screenshots">
                                 <Carousel playduration={3000}>
                                     <div className="carousel-slide">
-                                        <img src="https://via.placeholder.com/600x360/15100D/FF6A00?text=ESP32+%2B+PIR+Circuit" alt="ESP32 and PIR Motion Sensor Setup" />
+                                        <img src={proj6_1} alt="ESP32 and PIR Motion Sensor Setup" />
                                     </div>
                                     <div className="carousel-slide">
-                                        <img src="https://via.placeholder.com/600x360/15100D/FFC651?text=Ratchet+WebSocket+Stream" alt="PHP Ratchet WebSocket Stream" />
+                                        <img src={proj6_2} alt="PHP Ratchet WebSocket Stream" />
                                     </div>
                                     <div className="carousel-slide">
-                                        <img src="https://via.placeholder.com/600x360/15100D/FFE6CC?text=Live+Browser+Alert+Logs" alt="Live Browser Alert Logs" />
+                                        <img src={proj6_3} alt="Live Browser Alert Logs" />
+                                    </div>
+                                    <div className="carousel-slide">
+                                        <img src={proj6_4} alt="PHP Ratchet WebSocket Stream" />
+                                    </div>
+                                    <div className="carousel-slide">
+                                        <img src={proj6_5} alt="Live Browser Alert Logs" />
                                     </div>
                                 </Carousel>
                             </div>
@@ -251,22 +376,44 @@ export default function Projects(){
                                 <li>ESP32</li>
                                 <li>PHP Ratchet</li>
                                 <li>WebSockets</li>
+                                <li className="badge-featured">Embedded Systems</li>
+                            </ul>
+                            <Link to="#" target="_blank">View Repository</Link>
+                        </article>
+                        
+                        {/* Project 7 */}
+                        <article>
+                            <div className="project-carousel" aria-label="ATS-Friendly CV Generator Screenshots">
+                                <Carousel playduration={3000}>
+                                    <div className="carousel-slide">
+                                        <img src={proj7_1} alt="ATS-Friendly CV Generator User Interface" />
+                                    </div>
+                                    <div className="carousel-slide">
+                                        <img src={proj7_2} alt="ATS-Friendly CV Generator Save and Download" />
+                                    </div>
+                                </Carousel>
+                            </div>
+
+                            <h2>ATS-Friendly CV Generator</h2>
+                            <p>
+                                A lightweight web application that captures education, work experience, and technical projects 
+                                through structured forms and dynamically generates a clean, ATS-friendly, print-ready CV.
+                            </p>
+                            <ul>
+                                <li>HTML5</li>
+                                <li>CSS3</li>
+                                <li>JavaScript</li>
+                                <li className="badge-featured">ATS-Friendly</li>
                             </ul>
                             <Link to="#" target="_blank">View Repository</Link>
                         </article>
 
-                        
+                        {/* Project 8 */}
                         <article>
                             <div className="project-carousel" data-autoplay="4500" aria-label="Student Exam Score Predictor Screenshots">
                                 <Carousel playduration={3000}>
                                     <div className="carousel-slide">
-                                        <img src="https://via.placeholder.com/600x360/15100D/FF6A00?text=pandas+Data+Cleaning" alt="pandas Data Cleaning Notebook" />
-                                    </div>
-                                    <div className="carousel-slide">
-                                        <img src="https://via.placeholder.com/600x360/15100D/FFC651?text=Random+Forest+Regression" alt="Random Forest Regression Evaluation" />
-                                    </div>
-                                    <div className="carousel-slide">
-                                        <img src="https://via.placeholder.com/600x360/15100D/FFE6CC?text=Feature+Importance+Plot" alt="Feature Importance Chart" />
+                                        <img src={proj8_1} alt="Feature Importance Chart" />
                                     </div>
                                 </Carousel>
                             </div>
@@ -277,12 +424,13 @@ export default function Projects(){
                                 attendance to predict academic outcomes.
                             </p>
                             <ul>
-                                <li>Python</li>
+                                <li className="badge-featured">Python</li>
                                 <li>pandas</li>
                                 <li>scikit-learn</li>
                             </ul>
                             <Link to="#" target="_blank">View Repository</Link>
                         </article>
+
                     </section>
                 </main>
             </Content>

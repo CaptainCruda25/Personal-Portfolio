@@ -23,20 +23,20 @@ class Home extends React.Component {
                                 </div>
                             </div>
                             <figure>
-                                <img src="/intro.JPG" alt="Portrait of Carl Emmanuel Cruda" lazy />
+                                <img src="/intro.JPG" alt="Portrait of Carl Emmanuel Cruda" loading="lazy" />
                             </figure>
                         </section>
 
                         <section aria-labelledby="highlights-heading">
-                            <p class="section-kicker">Core Engineering Domains</p>
+                            <p className="section-kicker">Core Engineering Domains</p>
                             <h2 id="highlights-heading">What I Build</h2>
-                            <p class="section-subtitle">
+                            <p className="section-subtitle">
                                 End-to-end software &amp; embedded systems engineered for reliability, real-time responsiveness, and practical impact.
                             </p>
 
                             <article>
-                                <div class="focus-icon" aria-hidden="true">
-                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <div className="focus-icon" aria-hidden="true">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                                         <path d="M12 10a2 2 0 0 0-2 2c0 1.02-.1 2.51-.26 4" />
                                         <path d="M14 13.12c0 2.38 0 6.38-1 8.88" />
                                         <path d="M17.29 21.02c.12-.6.43-2.3.5-3.02" />
@@ -53,8 +53,8 @@ class Home extends React.Component {
                             </article>
 
                             <article>
-                                <div class="focus-icon" aria-hidden="true">
-                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <div className="focus-icon" aria-hidden="true">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                                         <rect x="4" y="4" width="16" height="16" rx="2" />
                                         <rect x="9" y="9" width="6" height="6" />
                                         <path d="M15 2v2" /><path d="M15 20v2" />
@@ -67,8 +67,8 @@ class Home extends React.Component {
                                 <p>Sensor-driven automation and real-time alert systems built with ESP32, Arduino, PIR motion sensors, and TCP socket streams.</p>
                             </article>
                             <article>
-                                <div class="focus-icon" aria-hidden="true">
-                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <div className="focus-icon" aria-hidden="true">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                                         <line x1="18" y1="20" x2="18" y2="10" />
                                         <line x1="12" y1="20" x2="12" y2="4" />
                                         <line x1="6" y1="20" x2="6" y2="14" />

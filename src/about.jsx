@@ -7,7 +7,7 @@ export default function About(){
                 <main>
                     <section aria-labelledby="about-heading">
                         <figure>
-                            <img src="/about.JPG" alt="Carl Emmanuel Cruda" lazy/>
+                            <img src="/about.JPG" alt="Carl Emmanuel Cruda" loading="lazy"/>
                         </figure>
                         <div>
                             <h1 id="about-heading">About Me</h1>
@@ -31,9 +31,9 @@ export default function About(){
                             <p>Graduated 2026 &bull; Thesis Group Leader</p>
                         </article>
                         <article>
-                            <h3>Academic OJT Intern (240 Hours)</h3>
-                            <p>Software &amp; Systems Development</p>
-                            <p>Completed 2024</p>
+                            <h3>Full-Stack Developer &amp; IT Support Intern </h3>
+                            <p>Emilio Aguinaldo College Medical Center – Cavite &bull; Web Systems &amp; IT Support</p>
+                            <p>Completed 2026</p>
                         </article>
                     </section>
 

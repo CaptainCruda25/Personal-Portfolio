@@ -201,7 +201,7 @@ section[aria-labelledby="hero-heading"] > div > div a:last-child {
     transition: border-color 0.15s ease, background-color 0.15s ease;
 }
 
-section[ledby="hero-heading"] > div > div a:last-child:hover {
+section[aria-labelledby="hero-heading"] > div > div a:last-child:hover {
     border-color: var(--primary);
     background-color: var(--tint-light);
 }
@@ -914,6 +914,58 @@ footer {
 
 @media (min-width: 1024px) {
     section[aria-labelledby="projects-heading"] { grid-template-columns: repeat(3, 1fr); }
+}
+
+section[aria-labelledby="contact-heading"] > div:first-of-type a {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start; /* Stops space-between from pushing icon & text apart */
+    gap: 0.65rem;                /* Exact space between SVG icon and the first letter */
+    padding: 1rem 1.25rem;
+    background-color: var(--surface-white);
+    border-radius: 0.75rem;
+    border: 1px solid var(--border-subtle);
+    font-weight: 700;
+    color: var(--text-dark);
+    transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+section[aria-labelledby="contact-heading"] > div:first-of-type a svg {
+    width: 1.25rem;
+    height: 1.25rem;
+    flex-shrink: 0;
+}
+
+section[aria-labelledby="contact-heading"] > div:first-of-type a::after {
+    content: "→";
+    color: var(--primary);
+    font-weight: 800;
+    margin-left: auto;           /* Pushes only the arrow to the far right edge */
+}
+
+/* Form Feedback Messages */
+.form-status {
+    display: none;
+    padding: 0.75rem 1rem;
+    border-radius: 0.5rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+    text-align: center;
+    line-height: 1.4;
+}
+
+.form-status.success {
+    display: block;
+    background-color: rgba(34, 197, 94, 0.12);
+    color: #86EFAC;
+    border: 1px solid rgba(34, 197, 94, 0.35);
+}
+
+.form-status.error {
+    display: block;
+    background-color: rgba(239, 68, 68, 0.12);
+    color: #FCA5A5;
+    border: 1px solid rgba(239, 68, 68, 0.35);
 }
 
 /* ==========================================================================
