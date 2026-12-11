@@ -1,0 +1,1 @@
+import{a as e,i as t,t as n}from"./index-DrUi4y2j.js";import{contents as r,elems as i,paths as a}from"./header-BV-FJ5RP.js";var o=n();function s(){return(0,o.jsx)(o.Fragment,{children:(0,o.jsx)(e,{children:r.map((e,n)=>(0,o.jsx)(t,{path:a[n],element:i[n]},e))})})}export{s as default};
