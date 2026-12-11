@@ -1,0 +1,1 @@
+import{o as e,s as t,t as n}from"./index-BQNgFTjP.js";var r=t(e(),1),i=n(),a=class extends r.Component{render(){return(0,i.jsx)(i.Fragment,{children:(0,i.jsx)(`footer`,{children:(0,i.jsx)(`p`,{children:`© 2026 CaptainGhost25. All rights reserved.`})})})}};export{a as default};
