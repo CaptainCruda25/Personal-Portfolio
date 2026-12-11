@@ -15,7 +15,7 @@ class System extends React.Component {
     render(){
         return (
             <>
-                <BrowserRouter>
+                <BrowserRouter basename="/Personal-Portfolio/">
                     <Suspense fallback={<Preloader />}>
                         <Header />
                         <Main />
