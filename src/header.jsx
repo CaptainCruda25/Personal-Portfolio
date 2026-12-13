@@ -7,7 +7,7 @@ import Contact from './contact'
 
 const contents = ['Home', 'Projects', 'About', 'Contact'];
 const paths = ['/', '/projects', '/about', '/contact'];
-const elems = [<Home />, <Projects />, <About />, <Contact />];
+const elems = [Home, Projects, About, Contact];
 
 class Header extends React.Component {
     render(){

@@ -5,9 +5,12 @@ export default function Main(){
     return (
         <>
             <Routes>
-                {contents.map((content, index) =>  
-                    <Route key={content} path={paths[index]} element={elems[index]} />
-                )}
+                {contents.map((content, index) => {
+                    const ComponentPages = elems[index];
+                    return (
+                        <Route key={content} path={paths[index]} element={<ComponentPages />} />
+                    );
+                })}
             </Routes>
         </>
     );
