@@ -12,7 +12,7 @@ class System extends React.Component {
     render(){
         return (
             <>
-                <BrowserRouter basename="/Personal-Portfolio">
+                <BrowserRouter basename={import.meta.env.BASE_URL}>
                     <Suspense fallback={<Preloader />}>
                         <Header />
                         <Main />

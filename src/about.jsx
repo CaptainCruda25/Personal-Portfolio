@@ -1,4 +1,5 @@
 import Content from './content'
+import aboutPic from "/about.JPG"
 
 export default function About(){
     return (
@@ -7,7 +8,7 @@ export default function About(){
                 <main>
                     <section aria-labelledby="about-heading">
                         <figure>
-                            <img src="/about.JPG" alt="Carl Emmanuel Cruda" loading="lazy"/>
+                            <img src={aboutPic} alt="Carl Emmanuel Cruda" loading="lazy"/>
                         </figure>
                         <div>
                             <h1 id="about-heading">About Me</h1>
