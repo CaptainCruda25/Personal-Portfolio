@@ -2,7 +2,6 @@ import React from 'react'
 import { Link } from 'react-router-dom'
 import { paths, elems } from './header'
 import Content from './content'
-import introPic from `${import.meta.env.BASE_URL}intro.JPG`
 
 class Home extends React.Component {
     render(){
@@ -24,7 +23,7 @@ class Home extends React.Component {
                                 </div>
                             </div>
                             <figure>
-                                <img src={introPic} alt="Portrait of Carl Emmanuel Cruda" loading="lazy" />
+                                <img src={`${import.meta.env.BASE_URL}intro.JP`} alt="Portrait of Carl Emmanuel Cruda" loading="lazy" />
                             </figure>
                         </section>
 
