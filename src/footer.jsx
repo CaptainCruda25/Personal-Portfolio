@@ -5,7 +5,7 @@ class Footer extends React.Component {
         return (
             <>
                 <footer>
-                    <p>&copy; 2026 CaptainGhost25. All rights reserved.</p>
+                    <p>&copy; 2026 Carl Emmanuel Cruda. All rights reserved.</p>
                 </footer>
             </>
         )

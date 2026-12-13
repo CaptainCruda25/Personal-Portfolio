@@ -2,7 +2,7 @@ import React from 'react'
 import { Link } from 'react-router-dom'
 import { paths, elems } from './header'
 import Content from './content'
-import introPic from "/intro.JPG"
+import introPic from `${import.meta.env.BASE_URL}intro.JPG`
 
 class Home extends React.Component {
     render(){

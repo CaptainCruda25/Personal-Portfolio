@@ -1,5 +1,5 @@
 import Content from './content'
-import aboutPic from "/about.JPG"
+import aboutPic from `${import.meta.env.BASE_URL}about.JPG`
 
 export default function About(){
     return (
