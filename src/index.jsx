@@ -23,7 +23,7 @@ class Home extends React.Component {
                                 </div>
                             </div>
                             <figure>
-                                <img src={`${import.meta.env.BASE_URL}intro.JP`} alt="Portrait of Carl Emmanuel Cruda" loading="lazy" />
+                                <img src={`${import.meta.env.BASE_URL}intro.JPG`} alt="Portrait of Carl Emmanuel Cruda" loading="lazy" />
                             </figure>
                         </section>
 
