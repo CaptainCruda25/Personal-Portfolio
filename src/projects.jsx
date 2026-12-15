@@ -405,7 +405,7 @@ export default function Projects(){
                                 <li>JavaScript</li>
                                 <li className="badge-featured">ATS-Friendly</li>
                             </ul>
-                            <Link to="#" target="_blank">View Repository</Link>
+                            <Link to="https://captaincruda25.github.io/CV-Generator/" target="_blank">View Live Site</Link>
                         </article>
 
                         {/* Project 8 */}

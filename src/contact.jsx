@@ -1,5 +1,43 @@
 import { Link } from 'react-router-dom'
+import {useState, useRef} from 'react'
+import { submitMail } from './services/emailServices'
+
+
 export default function Contact (){
+    const [inputs, setInputs] = useState({}); // Inputs
+    const [status, setStatus] = useState({type: '', message: ''}); // Status and message
+    const timer = useRef(null);
+
+    function handleChange(e){
+        const {name, value} = e.target;
+
+        setInputs(values => ({...values, [name]: value}));
+    }
+
+    function temporaryMessage(type, message){
+        if(timer.current) clearTimeout(timer.current);
+
+        setStatus({ type, message});
+
+        timer.current = setInterval(() => {
+            setStatus({type: '', message: ''});
+        }, 2000);
+    }
+
+    async function sendMail(e){
+        e.preventDefault();
+
+        try {
+            const res = await submitMail(inputs);
+            temporaryMessage('success', "Message sent!");
+            
+            setInputs({});
+        }
+        catch(err) {
+            setStatus({status: 'error', message: err.message || "Message not sent!"});
+        }
+    }
+
     return (
         <>
             <main>
@@ -59,22 +97,26 @@ export default function Contact (){
 
                     <div>
                         <h2>Send a Message</h2>
-                        <form onSubmit="" method="POST">
+                        <form onSubmit={sendMail}>
                             <div>
-                                <label for="name">Full Name</label>
-                                <input type="text" id="name" name="name" required placeholder="Juan Dela Cruz" />
+                                <label htmlFor="name">Full Name</label>
+                                <input type="text" id="name" name="name" onChange={handleChange} value={inputs.name || ''} required placeholder="Juan Dela Cruz" />
                             </div>
                             <div>
-                                <label for="email">Email Address</label>
-                                <input type="email" id="email" name="email" required placeholder="juan@example.com" />
+                                <label htmlFor="subject">Subject</label>
+                                <input type="text" id="subject" name="title" onChange={handleChange} value={inputs.title || ''} required placeholder="Project inquiry" />
                             </div>
                             <div>
-                                <label for="message">Message</label>
-                                <textarea id="message" name="message" rows="5" required placeholder="Hello Carl, I'd like to discuss..."></textarea>
+                                <label htmlFor="email">Email Address</label>
+                                <input type="email" id="email" name="email" onChange={handleChange} value={inputs.email || ""} required placeholder="juan@example.com" />
                             </div>
+                            <div>
+                                <label htmlFor="message">Message</label>
+                                <textarea id="message" name="message" onChange={handleChange} rows="5" required placeholder="Hello Carl, I'd like to discuss..." value={inputs.message || ""} />
                             <button type="submit">Send Message</button>
+                            </div>
                             {/* Status Message Container  */}
-                            <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+                            <p id="form-status" className={`form-status ${status.type}`} role="status" aria-live="polite">{status.message}</p>
                         </form>
                     </div>
                 </section>
